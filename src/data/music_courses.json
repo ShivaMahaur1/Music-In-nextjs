@@ -1,0 +1,57 @@
+{
+    "courses":[
+ 
+  {
+    "id": 1,
+    "title": "Beginner Guitar Mastery",
+    "slug": "beginner-guitar-mastery",
+    "description": "Learn the fundamentals of guitar playing, including chords, strumming patterns, and basic songs.",
+    "price": 59.99,
+    "instructor": "James Parker",
+    "isFeatured": true,
+    "image": "./guitar.png"
+  },
+  {
+    "id": 2,
+    "title": "Piano for Beginners",
+    "slug": "piano-for-beginners",
+    "description": "Start your piano journey by learning scales, chords, and simple classical pieces.",
+    "price": 49.99,
+    "instructor": "Sophia Kim",
+    "isFeatured": true,
+    "image": "./piano.png"
+  },
+  {
+    "id": 3,
+    "title": "Vocal Training Essentials",
+    "slug": "vocal-training-essentials",
+    "description": "Develop your voice with breathing techniques, vocal exercises, and pitch control training.",
+    "price": 69.99,
+    "instructor": "Emily Johnson",
+    "isFeatured": true,
+    "image": "./vocal.png"
+  },
+  {
+    "id": 4,
+    "title": "Music Production with Ableton Live",
+    "slug": "music-production-with-ableton-live",
+    "description": "Create, mix, and master music using Ableton Live with hands-on projects and sound design.",
+    "price": 99.99,
+    "instructor": "Daniel Rivera",
+    "isFeatured": true,
+    "image": "./mp.png"
+  },
+  {
+    "id": 5,
+    "title": "Drumming Basics",
+    "slug": "drumming-basics",
+    "description": "Learn rhythm, beats, and essential drumming techniques to play along with your favorite songs.",
+    "price": 54.99,
+    "instructor": "Michael Chen",
+    "isFeatured": true,
+    "image": "./drum.png"
+  }
+
+
+]
+}
